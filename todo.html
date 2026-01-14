@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>To List</h2>
+    <ol id="ol1">
+        <li>Complete Ai Skill Passport</li>
+        <li>Project Discussion</li>
+    </ol>
+    <input id="inp" type="text">
+    <button id="bt">ADD</button>
+    <button id="re">Remove</button>
+    <script>
+        const additem = () => {
+            //step 1: Read the user input
+            let userinput = document.querySelector("#inp").value
+            //step 2: create list item
+            let listitem = document.createElement("li")
+            listitem.textContent = userinput
+            //step3: Target the list
+            let list=document.querySelector("#ol1")
+            //step 4: add item
+            list.appendChild(listitem)
+            console.log(listitem)
+        }
+        let btn = document.querySelector("#bt")
+        // document.getElementById("bt")
+        btn.addEventListener("click", additem)
+
+    </script>
+</body>
+
+</html>

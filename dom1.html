@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+</head>
+<body>
+    <h1 id="myh1">DOM MANIPULATION</h1>
+    <div id="mydiv">
+
+    </div>
+    <script>
+        let ele=document.getElementById("myh1")
+        console.log("ENTIRE ELEMENT :",ele)
+        console.log("CONTENT OF ELEMENT :",ele.textContent)
+        //update content
+        ele.textContent="new content "
+        ele.innerHTML="<u>new content</u>"
+        ele.style.backgroundColor="red"
+        ele.style.color="yellow"
+    </script>
+</body>
+</html>
